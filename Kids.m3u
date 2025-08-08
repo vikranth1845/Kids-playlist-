@@ -1,0 +1,13 @@
+#EXTM3U
+#EXTINF:1 tvg-name="Discovery kids" tvg-logo="https://live.dinesh29.com.np/logos/jiotvplus/discoverykids2.png" group-title="Kids",Discovery kids
+https://live.dinesh29.com.np/stream/jiotvplus/discoverykids2/master.m3u8
+#EXTINF:1 tvg-name="Disney Channel" tvg-logo="https://live.dinesh29.com.np/logos/jiotvplus/disneychannel.png" group-title="Kids",Disney Channel
+https://live.dinesh29.com.np/stream/jiotvplus/disneychannel/master.m3u8
+#EXTINF:1 tvg-name="Hungama" tvg-logo="https://live.dinesh29.com.np/logos/jiotvplus/hungama.png" group-title="Kids",Hungama
+https://live.dinesh29.com.np/stream/jiotvplus/hungama/master.m3u8
+#EXTINF:1 tvg-name="Disney Jr" tvg-logo="https://live.dinesh29.com.np/logos/jiotvplus/disneyjunior.png" group-title="Kids",Disney Jr
+https://live.dinesh29.com.np/stream/jiotvplus/disneyjunior/master.m3u8
+#EXTINF:1 tvg-name="Disney International" tvg-logo="https://live.dinesh29.com.np/logos/jiotvplus/disneyinternationalhd.png" group-title="Kids",Disney International
+https://live.dinesh29.com.np/stream/jiotvplus/disneyinternationalhd/master.m3u8
+#EXTINF:1 tvg-name="Super Hungama" tvg-logo="https://live.dinesh29.com.np/logos/jiotvplus/superhungama.png" group-title="Kids",Super Hungama
+https://live.dinesh29.com.np/stream/jiotvplus/superhungama/master.m3u8
